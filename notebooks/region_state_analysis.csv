@@ -1,0 +1,60 @@
+Region,State/Province,Total_Shipments,Total_Sales,Total_Gross_Profit
+Atlantic,Connecticut,82,980.57,653.83
+Atlantic,Delaware,96,1323.59,861.71
+Atlantic,District of Columbia,10,142.25,95.85
+Atlantic,Maine,8,126.48,85.10000000000001
+Atlantic,Maryland,105,1476.99,997.5699999999999
+Atlantic,Massachusetts,135,1806.99,1179.99
+Atlantic,New Brunswick,8,172.72,118.72
+Atlantic,New Hampshire,27,428.27,264.53
+Atlantic,New Jersey,130,1578.3500000000001,1017.76
+Atlantic,New York,1128,15541.03,10222.44
+Atlantic,Newfoundland and Labrador,6,162.0,112.5
+Atlantic,Nova Scotia,6,87.5,56.900000000000006
+Atlantic,Ohio,469,6768.95,4413.03
+Atlantic,Ontario,58,814.57,542.57
+Atlantic,Pennsylvania,587,8027.03,5225.47
+Atlantic,Prince Edward Island,10,130.1,88.66
+Atlantic,Quebec,50,597.68,381.36
+Atlantic,Rhode Island,56,805.76,501.84000000000003
+Atlantic,Vermont,11,162.44,109.98
+Atlantic,West Virginia,4,63.97,43.89
+Gulf,Alabama,61,995.11,622.11
+Gulf,Arkansas,60,891.94,588.02
+Gulf,Florida,383,4804.02,3207.11
+Gulf,Georgia,184,2692.84,1751.32
+Gulf,Kentucky,139,1880.63,1242.3700000000001
+Gulf,Louisiana,42,525.21,347.45
+Gulf,Mississippi,53,844.1800000000001,557.94
+Gulf,North Carolina,249,3450.86,2331.16
+Gulf,South Carolina,42,601.07,398.83
+Gulf,Tennessee,183,2383.56,1573.52
+Gulf,Virginia,224,3177.84,2080.84
+Interior,Illinois,492,6898.96,4557.68
+Interior,Indiana,149,2002.78,1343.44
+Interior,Iowa,30,400.37,269.96999999999997
+Interior,Kansas,24,263.18,179.22
+Interior,Manitoba,12,138.25,90.27
+Interior,Michigan,255,3331.0,2236.21
+Interior,Minnesota,89,1161.46,779.28
+Interior,Missouri,66,882.83,595.41
+Interior,Nebraska,38,483.53000000000003,327.89
+Interior,North Dakota,7,109.66,73.96000000000001
+Interior,Oklahoma,66,877.65,595.91
+Interior,South Dakota,12,151.34,104.14
+Interior,Texas,985,13416.09,8909.53
+Interior,Wisconsin,110,1920.5,1219.58
+Pacific,Alberta,26,530.32,326.3
+Pacific,Arizona,224,3587.55,2290.11
+Pacific,British Columbia,22,290.9,198.3
+Pacific,California,2001,27917.4,18479.42
+Pacific,Colorado,182,2544.91,1694.63
+Pacific,Idaho,21,225.25,152.15
+Pacific,Montana,15,202.11,135.47
+Pacific,Nevada,39,759.46,469.48
+Pacific,New Mexico,37,502.71000000000004,335.17
+Pacific,Oregon,124,1920.15,1253.11
+Pacific,Saskatchewan,2,29.25,18.99
+Pacific,Utah,53,856.41,556.21
+Pacific,Washington,506,6921.15,4566.64
+Pacific,Wyoming,1,13.96,9.96

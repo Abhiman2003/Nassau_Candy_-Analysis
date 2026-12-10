@@ -1,0 +1,197 @@
+Factory → State,Shipment_Count,Total_Sales,Total_Cost,Total_Gross_Profit,Gross_Profit_Margin_%
+Lot's O' Nuts → California,1125,15044.9,4643.9,10401.0,69.1330617019721
+Wicked Choccy's → California,823,11394.0,3972.68,7421.32,65.13357907670704
+Lot's O' Nuts → New York,645,8757.81,2702.8,6055.01,69.13840332229177
+Lot's O' Nuts → Texas,569,7642.34,2364.0,5278.34,69.06706584632457
+Wicked Choccy's → New York,436,5518.25,1924.1399999999999,3594.11,65.13133692746796
+Wicked Choccy's → Texas,388,5140.5,1792.76,3347.74,65.12479330804396
+Lot's O' Nuts → Pennsylvania,331,4338.55,1344.9,2993.65,69.0011639833585
+Lot's O' Nuts → Illinois,267,3539.21,1086.7,2452.51,69.29540773223404
+Lot's O' Nuts → Washington,269,3492.91,1077.0,2415.91,69.16611077869169
+Lot's O' Nuts → Ohio,262,3472.7400000000002,1072.5,2400.24,69.1166053318129
+Wicked Choccy's → Washington,221,3023.0,1053.36,1969.6399999999999,65.15514389679127
+Wicked Choccy's → Pennsylvania,227,2804.25,977.26,1826.99,65.15075332085227
+Wicked Choccy's → Illinois,210,2801.5,976.28,1825.22,65.15152596823131
+Lot's O' Nuts → Florida,209,2640.13,819.4,1820.73,68.96364951725862
+Wicked Choccy's → Ohio,189,2479.75,864.02,1615.73,65.15697146889808
+Lot's O' Nuts → Michigan,147,2103.76,652.9,1450.86,68.96509107502756
+Lot's O' Nuts → North Carolina,143,2045.6100000000001,628.6,1417.01,69.27077986517467
+Wicked Choccy's → Florida,161,2009.25,700.66,1308.59,65.12828169715067
+Lot's O' Nuts → Virginia,109,1538.84,479.6,1059.24,68.8336669179382
+Lot's O' Nuts → Georgia,110,1474.09,446.3,1027.79,69.7236939399901
+Lot's O' Nuts → Arizona,111,1468.05,454.9,1013.15,69.01331698511632
+Lot's O' Nuts → Colorado,103,1447.66,448.6,999.0600000000001,69.01206084301562
+Wicked Choccy's → Virginia,106,1490.0,519.8,970.2,65.11409395973155
+Lot's O' Nuts → Tennessee,109,1361.56,419.8,941.76,69.16771938071037
+Wicked Choccy's → Arizona,105,1429.5,498.04,931.46,65.15984610003498
+Wicked Choccy's → North Carolina,101,1376.25,479.5,896.75,65.1589464123524
+Lot's O' Nuts → Indiana,90,1253.78,384.2,869.58,69.35666544369826
+Lot's O' Nuts → Oregon,77,1085.9,334.3,751.6,69.21447647112994
+Wicked Choccy's → Michigan,100,1127.0,393.44,733.56,65.08961845607809
+Lot's O' Nuts → Kentucky,77,1039.13,323.4,715.73,68.87781124594612
+Lot's O' Nuts → Massachusetts,76,1003.24,312.7,690.54,68.83098760017543
+Secret Factory → California,31,1238.75,618.2,620.55,50.09485368314833
+Wicked Choccy's → Tennessee,67,915.75,319.54,596.21,65.1061971061971
+Wicked Choccy's → Colorado,70,906.5,316.28,590.22,65.10976282404854
+Lot's O' Nuts → New Jersey,65,825.88,257.9,567.98,68.77270305613406
+Lot's O' Nuts → Maryland,60,812.74,245.20000000000002,567.54,69.83045008243718
+Wicked Choccy's → Georgia,65,862.25,300.82,561.43,65.11220643664831
+Lot's O' Nuts → Wisconsin,58,768.25,236.3,531.95,69.24178327367395
+Secret Factory → New York,24,1026.25,511.8,514.45,50.12911084043849
+Wicked Choccy's → Kentucky,58,769.25,267.86,501.39,65.17907052323692
+Wicked Choccy's → Wisconsin,47,737.25,257.42,479.83,65.08375720583248
+Wicked Choccy's → Indiana,54,708.25,246.94,461.31,65.1337804447582
+Wicked Choccy's → New Jersey,59,672.0,234.44,437.56,65.11309523809524
+Wicked Choccy's → Massachusetts,54,671.25,234.3,436.95,65.09497206703911
+Lot's O' Nuts → Delaware,43,631.59,195.4,436.19,69.0622080780253
+Wicked Choccy's → Maryland,41,652.25,227.01999999999998,425.23,65.19432732847835
+Wicked Choccy's → Oregon,43,628.25,218.74,409.51,65.18265021886191
+Lot's O' Nuts → Oklahoma,41,569.4,174.4,395.0,69.371268001405
+Wicked Choccy's → Delaware,49,601.5,210.07999999999998,391.42,65.0739817123857
+Lot's O' Nuts → Minnesota,43,561.21,172.4,388.81,69.28066142798596
+Wicked Choccy's → Minnesota,45,595.25,207.38,387.87,65.16085678286434
+Secret Factory → Ohio,13,768.75,383.8,384.95,50.074796747967476
+Secret Factory → Pennsylvania,19,762.5,379.6,382.9,50.21639344262295
+Lot's O' Nuts → Connecticut,47,523.59,161.3,362.29,69.19345289253042
+Lot's O' Nuts → Missouri,36,514.08,155.0,359.08,69.84905073140366
+Lot's O' Nuts → Alabama,34,475.61,148.7,326.91,68.73488782826266
+Secret Factory → Arizona,5,640.0,320.0,320.0,50.0
+Lot's O' Nuts → Mississippi,30,448.43,136.1,312.33,69.64966661463328
+Wicked Choccy's → Ontario,30,466.25,162.9,303.35,65.06166219839142
+Lot's O' Nuts → Arkansas,31,434.69,135.0,299.69,68.94338494099243
+Wicked Choccy's → Connecticut,31,440.75,153.74,287.01,65.11854792966534
+Secret Factory → Illinois,13,546.25,272.6,273.65,50.096109839816926
+Lot's O' Nuts → Utah,29,393.91,123.8,270.11,68.57150110431317
+Secret Factory → Texas,16,517.5,248.8,268.7,51.92270531400966
+Lot's O' Nuts → Nevada,24,389.21000000000004,121.1,268.11,68.88569152899463
+Wicked Choccy's → Arkansas,27,393.5,137.12,256.38,65.15374841168996
+Lot's O' Nuts → Rhode Island,30,353.76,110.9,242.86,68.65106286748079
+Lot's O' Nuts → Ontario,28,348.32,109.1,239.22,68.67822691777677
+Wicked Choccy's → Utah,23,362.5,126.4,236.1,65.13103448275862
+Wicked Choccy's → Missouri,29,362.25,126.42,235.82999999999998,65.10144927536231
+Wicked Choccy's → Alabama,22,333.75,116.5,217.25,65.09363295880149
+Secret Factory → Wisconsin,5,415.0,207.2,207.8,50.0722891566265
+Wicked Choccy's → Mississippi,22,315.75,110.14,205.61,65.11797307996834
+Lot's O' Nuts → Nebraska,23,295.28000000000003,89.9,205.38,69.55432132213491
+Wicked Choccy's → Oklahoma,25,308.25,107.34,200.91,65.17761557177616
+Wicked Choccy's → South Carolina,19,307.0,106.84,200.16,65.19869706840392
+Lot's O' Nuts → Louisiana,24,283.71000000000004,86.4,197.31,69.54636776990588
+Lot's O' Nuts → South Carolina,21,281.32,86.4,194.92000000000002,69.28764396416892
+Wicked Choccy's → Rhode Island,21,282.25,98.42,183.83,65.1302037201063
+Lot's O' Nuts → New Mexico,18,260.71,81.3,179.41,68.81592574124507
+Secret Factory → Washington,11,351.25,175.4,175.85,50.064056939501775
+Lot's O' Nuts → British Columbia,18,253.4,79.6,173.8,68.5872138910813
+Lot's O' Nuts → Quebec,24,242.93,77.1,165.83,68.26246243773927
+Wicked Choccy's → Quebec,24,254.75,89.22,165.53,64.97742885181552
+Secret Factory → Georgia,7,317.5,158.4,159.1,50.11023622047244
+Lot's O' Nuts → Iowa,16,227.87,70.4,157.47,69.10519155658929
+Wicked Choccy's → New Mexico,17,229.5,80.24,149.26,65.03703703703704
+Wicked Choccy's → Louisiana,15,220.5,76.96,143.54,65.09750566893425
+Lot's O' Nuts → Alberta,16,204.32,62.900000000000006,141.42000000000002,69.21495693030542
+Wicked Choccy's → New Hampshire,11,208.25,72.74,135.51,65.07082833133254
+Lot's O' Nuts → Kansas,15,188.93,58.1,130.83,69.24786958132643
+Lot's O' Nuts → New Hampshire,13,178.02,55.0,123.02,69.10459498932704
+Wicked Choccy's → Nebraska,14,185.75,64.53999999999999,121.21,65.25437415881561
+Lot's O' Nuts → Newfoundland and Labrador,6,162.0,49.5,112.5,69.44444444444444
+Wicked Choccy's → Iowa,14,172.5,60.0,112.5,65.21739130434783
+Secret Factory → Colorado,7,171.25,67.4,103.85,60.64233576642335
+Secret Factory → Nevada,2,202.5,101.2,101.3,50.02469135802469
+Lot's O' Nuts → Idaho,14,146.5,45.6,100.9,68.87372013651878
+Wicked Choccy's → Nevada,12,151.5,52.68,98.82,65.22772277227722
+Wicked Choccy's → Alberta,8,146.0,51.12,94.88,64.98630136986301
+Secret Factory → Alberta,2,180.0,90.0,90.0,50.0
+Secret Factory → Oregon,2,180.0,90.0,90.0,50.0
+Lot's O' Nuts → District of Columbia,8,126.0,40.7,85.3,67.6984126984127
+Lot's O' Nuts → South Dakota,9,117.59,35.5,82.09,69.81035802364147
+Wicked Choccy's → Manitoba,10,120.25,41.98,78.27,65.08939708939708
+Secret Factory → Alabama,3,150.0,74.8,75.2,50.13333333333333
+Lot's O' Nuts → Vermont,5,103.19,30.8,72.39,70.15214652582615
+Wicked Choccy's → Montana,7,109.5,38.04,71.46,65.26027397260273
+Secret Factory → Rhode Island,3,142.5,71.2,71.3,50.03508771929825
+Lot's O' Nuts → New Brunswick,4,97.72,28.0,69.72,71.34670487106017
+Lot's O' Nuts → Montana,8,92.61,28.6,64.01,69.11780585249974
+Wicked Choccy's → Nova Scotia,6,87.5,30.6,56.900000000000006,65.02857142857144
+Lot's O' Nuts → Prince Edward Island,6,78.1,23.2,54.9,70.29449423815622
+Secret Factory → Florida,7,78.75,26.6,52.15,66.22222222222221
+Wicked Choccy's → Idaho,7,78.75,27.5,51.25,65.07936507936508
+Secret Factory → Utah,1,100.0,50.0,50.0,50.0
+Secret Factory → Quebec,2,100.0,50.0,50.0,50.0
+Secret Factory → Massachusetts,2,100.0,50.0,50.0,50.0
+Lot's O' Nuts → Maine,6,71.23,22.200000000000003,49.03,68.83335673171416
+Wicked Choccy's → New Brunswick,4,75.0,26.0,49.0,65.33333333333333
+Wicked Choccy's → Kansas,9,74.25,25.86,48.39,65.17171717171718
+Secret Factory → Virginia,5,93.75,46.6,47.15,50.29333333333334
+Secret Factory → Michigan,5,82.5,40.8,41.7,50.54545454545455
+Secret Factory → Mississippi,1,80.0,40.0,40.0,50.0
+Lot's O' Nuts → North Dakota,5,57.160000000000004,17.5,39.66,69.38418474457661
+Wicked Choccy's → Maine,2,55.25,19.18,36.07,65.28506787330318
+Wicked Choccy's → North Dakota,2,52.5,18.2,34.3,65.33333333333333
+Wicked Choccy's → Prince Edward Island,4,52.0,18.24,33.76,64.92307692307692
+The Other Factory → California,21,233.75,200.0,33.75,14.43850267379679
+Wicked Choccy's → Vermont,5,51.75,18.06,33.69,65.10144927536231
+Secret Factory → Arkansas,2,63.75,31.8,31.95,50.117647058823536
+Secret Factory → Tennessee,3,62.5,30.8,31.7,50.72
+Secret Factory → Delaware,1,60.0,30.0,30.0,50.0
+The Other Factory → New York,14,181.75,152.0,29.75,16.368638239339752
+Sugar Shack → New York,9,56.97,27.85,29.12,51.11462173073548
+Lot's O' Nuts → West Virginia,2,38.72,11.3,27.42,70.81611570247934
+Wicked Choccy's → British Columbia,4,37.5,13.0,24.5,65.33333333333333
+Secret Factory → Kentucky,2,46.25,23.0,23.25,50.27027027027027
+Sugar Shack → Florida,3,36.89,14.25,22.64,61.37164543236649
+Wicked Choccy's → South Dakota,3,33.75,11.7,22.05,65.33333333333333
+Wicked Choccy's → Saskatchewan,2,29.25,10.26,18.99,64.92307692307692
+The Other Factory → Arizona,2,38.75,20.0,18.75,48.38709677419355
+Wicked Choccy's → West Virginia,2,25.25,8.78,16.47,65.22772277227722
+Sugar Shack → Pennsylvania,3,24.23,9.8,14.43,59.554271564176645
+Lot's O' Nuts → Manitoba,2,18.0,6.0,12.0,66.66666666666666
+Secret Factory → Indiana,4,21.25,10.2,11.05,52.0
+Wicked Choccy's → District of Columbia,2,16.25,5.699999999999999,10.55,64.92307692307693
+Secret Factory → North Carolina,4,20.0,9.6,10.4,52.0
+Sugar Shack → Michigan,3,17.740000000000002,7.65,10.09,56.8771138669673
+Lot's O' Nuts → Wyoming,1,13.96,4.0,9.96,71.34670487106017
+Sugar Shack → Ohio,2,18.46,8.6,9.86,53.412784398699884
+The Other Factory → Texas,9,100.75,93.0,7.75,7.6923076923076925
+The Other Factory → Pennsylvania,7,97.5,90.0,7.5,7.6923076923076925
+Sugar Shack → Texas,3,15.0,8.0,7.0,46.666666666666664
+The Other Factory → North Carolina,1,9.0,2.0,7.0,77.77777777777779
+Sugar Shack → Arizona,1,11.25,4.5,6.75,60.0
+Secret Factory → New Mexico,2,12.5,6.0,6.5,52.0
+Sugar Shack → Illinois,2,12.0,5.7,6.3,52.5
+Secret Factory → Louisiana,2,11.25,5.4,5.85,52.0
+The Other Factory → New Jersey,3,68.25,63.0,5.25,7.6923076923076925
+Secret Factory → Maryland,3,8.75,4.2,4.55,52.0
+The Other Factory → Virginia,4,55.25,51.0,4.25,7.6923076923076925
+The Other Factory → Washington,4,52.0,48.0,4.0,7.6923076923076925
+Secret Factory → Vermont,1,7.5,3.6,3.9,52.0
+Sugar Shack → New Jersey,1,5.97,2.25,3.72,62.311557788944725
+Secret Factory → New Jersey,2,6.25,3.0,3.25,52.0
+The Other Factory → Tennessee,3,42.25,39.0,3.25,7.6923076923076925
+Secret Factory → New Hampshire,1,6.25,3.0,3.25,52.0
+Secret Factory → South Carolina,1,6.25,3.0,3.25,52.0
+The Other Factory → Florida,3,39.0,36.0,3.0,7.6923076923076925
+The Other Factory → Georgia,2,39.0,36.0,3.0,7.6923076923076925
+Sugar Shack → California,1,6.0,3.2,2.8,46.666666666666664
+The Other Factory → New Hampshire,2,35.75,33.0,2.75,7.6923076923076925
+The Other Factory → Alabama,2,35.75,33.0,2.75,7.6923076923076925
+Secret Factory → Minnesota,1,5.0,2.4,2.6,52.0
+The Other Factory → Massachusetts,3,32.5,30.0,2.5,7.6923076923076925
+Sugar Shack → Connecticut,1,3.98,1.5,2.48,62.311557788944725
+The Other Factory → Ohio,3,29.25,27.0,2.25,7.6923076923076925
+Sugar Shack → Delaware,1,4.5,2.4,2.1,46.666666666666664
+Sugar Shack → Rhode Island,1,4.5,2.4,2.1,46.666666666666664
+The Other Factory → Kentucky,2,26.0,24.0,2.0,7.6923076923076925
+The Other Factory → Delaware,2,26.0,24.0,2.0,7.6923076923076925
+The Other Factory → Oregon,2,26.0,24.0,2.0,7.6923076923076925
+The Other Factory → Rhode Island,1,22.75,21.0,1.75,7.6923076923076925
+The Other Factory → Indiana,1,19.5,18.0,1.5,7.6923076923076925
+The Other Factory → Colorado,2,19.5,18.0,1.5,7.6923076923076925
+Secret Factory → Nebraska,1,2.5,1.2,1.3,52.0
+Secret Factory → Connecticut,1,2.5,1.2,1.3,52.0
+The Other Factory → Nevada,1,16.25,15.0,1.25,7.6923076923076925
+Sugar Shack → Washington,1,1.99,0.75,1.24,62.311557788944725
+The Other Factory → Louisiana,1,9.75,9.0,0.75,7.6923076923076925
+The Other Factory → Connecticut,2,9.75,9.0,0.75,7.6923076923076925
+Sugar Shack → Tennessee,1,1.5,0.9,0.6,40.0
+The Other Factory → Missouri,1,6.5,6.0,0.5,7.6923076923076925
+The Other Factory → South Carolina,1,6.5,6.0,0.5,7.6923076923076925
+The Other Factory → Maryland,1,3.25,3.0,0.25,7.6923076923076925

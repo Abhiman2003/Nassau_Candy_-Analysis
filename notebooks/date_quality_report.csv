@@ -1,0 +1,10 @@
+Metric,Value
+Total Records,10194.0
+Date Parsing Errors,0.0
+Negative Shipping Durations,0.0
+Shipments Above 30 Days,10194.0
+Shipments Above 60 Days,10194.0
+Shipments Above 365 Days,10194.0
+Minimum Lead Time,904.0
+Maximum Lead Time,1642.0
+Average Lead Time,1320.84
